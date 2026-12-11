@@ -49,10 +49,10 @@ legal-agent-benchmark/
    ```bash
    git pull origin Development
    ```
-2. Make changes and commit with clear messages:
+2. Make changes and commit using [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`):
    ```bash
    git add <files>
-   git commit -m "Describe your change"
+   git commit -m "docs(readme): describe your change"
    ```
 3. Push to `Development` (or open a Pull Request when collaborating on features):
    ```bash
