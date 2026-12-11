@@ -8,7 +8,7 @@
 
 ## Overview
 
-`legal-agent-benchmark` is a benchmark suite for measuring the **reliability, accuracy, and consistency** of AI agents performing legal contract analysis. Unlike general-purpose LLM evaluations, this project focuses on high-stakes, multi-step legal workflows where grounded citations, edge-case handling, and consistent reasoning matter.
+`legal-agent-benchmark` is a benchmark suite for measuring the **reliability, accuracy, and consistency** of AI agents performing legal contract analysis. Unlike general-purpose LLM evaluations, this project targets high-stakes, multi-step legal workflows where grounded citations, edge-case handling, and consistent reasoning matter.
 
 ## Focus Areas
 
@@ -25,6 +25,10 @@ legal-agent-benchmark/
 ```
 
 *(Datasets, agent runners, and scoring scripts will be added as modules are implemented.)*
+
+## Disclaimer
+
+This project is for research and evaluation only. It is **not** legal advice and must not be used as a substitute for review by a qualified attorney.
 
 ## Getting Started
 
@@ -58,3 +62,5 @@ legal-agent-benchmark/
    ```bash
    git push origin Development
    ```
+
+Questions or ideas welcome via issues on the repository.
